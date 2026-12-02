@@ -1,9 +1,9 @@
 {
   "username": "Aakashxnoir",
-  "updated_at": "2026-11-30T19:26:53.038714+00:00",
-  "total_contributions": 294,
-  "current_streak": 64,
-  "longest_streak": 64,
+  "updated_at": "2026-12-02T02:55:19.103311+00:00",
+  "total_contributions": 297,
+  "current_streak": 65,
+  "longest_streak": 65,
   "best_day": {
     "date": "2026-10-23",
     "count": 21
@@ -21,7 +21,8 @@
     "2026-08": 10,
     "2026-09": 10,
     "2026-10": 170,
-    "2026-11": 61
+    "2026-11": 62,
+    "2026-12": 2
   },
   "days": [
     {
@@ -1851,8 +1852,18 @@
     },
     {
       "date": "2026-11-30",
-      "count": 5,
+      "count": 6,
+      "level": 2
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "level": 0
     }
   ]
 }
