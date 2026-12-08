@@ -261,7 +261,7 @@
     <rect class="cell d-24" x="332" y="156" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-18: No contributions</title></rect>
     <rect class="cell d-19" x="346" y="72" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-19: No contributions</title></rect>
     <rect class="cell d-20" x="346" y="86" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-20: No contributions</title></rect>
-    <rect class="cell d-21" x="346" y="100" width="11" height="11" rx="2" fill="#26a641"><title>2026-04-21: 10 contributions</title></rect>
+    <rect class="cell d-21" x="346" y="100" width="11" height="11" rx="2" fill="#006d32"><title>2026-04-21: 10 contributions</title></rect>
     <rect class="cell d-22" x="346" y="114" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-22: No contributions</title></rect>
     <rect class="cell d-23" x="346" y="128" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-23: No contributions</title></rect>
     <rect class="cell d-24" x="346" y="142" width="11" height="11" rx="2" fill="#161b22"><title>2026-04-24: No contributions</title></rect>
@@ -288,7 +288,7 @@
     <rect class="cell d-27" x="388" y="142" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-15: No contributions</title></rect>
     <rect class="cell d-28" x="388" y="156" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-16: No contributions</title></rect>
     <rect class="cell d-23" x="402" y="72" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-17: No contributions</title></rect>
-    <rect class="cell d-24" x="402" y="86" width="11" height="11" rx="2" fill="#006d32"><title>2026-05-18: 4 contributions</title></rect>
+    <rect class="cell d-24" x="402" y="86" width="11" height="11" rx="2" fill="#0e4429"><title>2026-05-18: 4 contributions</title></rect>
     <rect class="cell d-25" x="402" y="100" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-19: No contributions</title></rect>
     <rect class="cell d-26" x="402" y="114" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-20: No contributions</title></rect>
     <rect class="cell d-27" x="402" y="128" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-21: No contributions</title></rect>
@@ -433,25 +433,25 @@
     <rect class="cell d-46" x="682" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-07: 1 contribution</title></rect>
     <rect class="cell d-47" x="682" y="128" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-08: 1 contribution</title></rect>
     <rect class="cell d-48" x="682" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-09: 1 contribution</title></rect>
-    <rect class="cell d-49" x="682" y="156" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-10: 5 contributions</title></rect>
+    <rect class="cell d-49" x="682" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-10: 5 contributions</title></rect>
     <rect class="cell d-44" x="696" y="72" width="11" height="11" rx="2" fill="#69f0a0"><title>2026-10-11: 19 contributions</title></rect>
     <rect class="cell d-45" x="696" y="86" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-12: 3 contributions</title></rect>
     <rect class="cell d-46" x="696" y="100" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-13: 6 contributions</title></rect>
     <rect class="cell d-47" x="696" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-14: 3 contributions</title></rect>
-    <rect class="cell d-48" x="696" y="128" width="11" height="11" rx="2" fill="#26a641"><title>2026-10-15: 8 contributions</title></rect>
+    <rect class="cell d-48" x="696" y="128" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-15: 8 contributions</title></rect>
     <rect class="cell d-49" x="696" y="142" width="11" height="11" rx="2" fill="#69f0a0"><title>2026-10-16: 18 contributions</title></rect>
     <rect class="cell d-50" x="696" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-17: 2 contributions</title></rect>
     <rect class="cell d-45" x="710" y="72" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-18: 6 contributions</title></rect>
-    <rect class="cell d-46" x="710" y="86" width="11" height="11" rx="2" fill="#26a641"><title>2026-10-19: 8 contributions</title></rect>
-    <rect class="cell d-47" x="710" y="100" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-20: 4 contributions</title></rect>
+    <rect class="cell d-46" x="710" y="86" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-19: 8 contributions</title></rect>
+    <rect class="cell d-47" x="710" y="100" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-20: 4 contributions</title></rect>
     <rect class="cell d-48" x="710" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-21: 2 contributions</title></rect>
-    <rect class="cell d-49" x="710" y="128" width="11" height="11" rx="2" fill="#26a641"><title>2026-10-22: 8 contributions</title></rect>
+    <rect class="cell d-49" x="710" y="128" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-22: 8 contributions</title></rect>
     <rect class="cell d-50" x="710" y="142" width="11" height="11" rx="2" fill="#69f0a0"><title>2026-10-23: 21 contributions</title></rect>
-    <rect class="cell d-51" x="710" y="156" width="11" height="11" rx="2" fill="#26a641"><title>2026-10-24: 8 contributions</title></rect>
-    <rect class="cell d-46" x="724" y="72" width="11" height="11" rx="2" fill="#69f0a0"><title>2026-10-25: 14 contributions</title></rect>
+    <rect class="cell d-51" x="710" y="156" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-24: 8 contributions</title></rect>
+    <rect class="cell d-46" x="724" y="72" width="11" height="11" rx="2" fill="#26a641"><title>2026-10-25: 14 contributions</title></rect>
     <rect class="cell d-47" x="724" y="86" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-26: 6 contributions</title></rect>
     <rect class="cell d-48" x="724" y="100" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-27: 6 contributions</title></rect>
-    <rect class="cell d-49" x="724" y="114" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-28: 4 contributions</title></rect>
+    <rect class="cell d-49" x="724" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-28: 4 contributions</title></rect>
     <rect class="cell d-50" x="724" y="128" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-29: 2 contributions</title></rect>
     <rect class="cell d-51" x="724" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-30: 2 contributions</title></rect>
     <rect class="cell d-52" x="724" y="156" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-31: 6 contributions</title></rect>
@@ -462,18 +462,18 @@
     <rect class="cell d-51" x="738" y="128" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-05: 2 contributions</title></rect>
     <rect class="cell d-52" x="738" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-06: 2 contributions</title></rect>
     <rect class="cell d-53" x="738" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-07: 1 contribution</title></rect>
-    <rect class="cell d-48" x="752" y="72" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-08: 4 contributions</title></rect>
-    <rect class="cell d-49" x="752" y="86" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-09: 4 contributions</title></rect>
-    <rect class="cell d-50" x="752" y="100" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-10: 4 contributions</title></rect>
+    <rect class="cell d-48" x="752" y="72" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-08: 4 contributions</title></rect>
+    <rect class="cell d-49" x="752" y="86" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-09: 4 contributions</title></rect>
+    <rect class="cell d-50" x="752" y="100" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-10: 4 contributions</title></rect>
     <rect class="cell d-51" x="752" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-11: 1 contribution</title></rect>
     <rect class="cell d-52" x="752" y="128" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-12: 1 contribution</title></rect>
-    <rect class="cell d-53" x="752" y="142" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-13: 5 contributions</title></rect>
+    <rect class="cell d-53" x="752" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-13: 5 contributions</title></rect>
     <rect class="cell d-54" x="752" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-14: 2 contributions</title></rect>
     <rect class="cell d-49" x="766" y="72" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-15: 1 contribution</title></rect>
-    <rect class="cell d-50" x="766" y="86" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-16: 4 contributions</title></rect>
+    <rect class="cell d-50" x="766" y="86" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-16: 4 contributions</title></rect>
     <rect class="cell d-51" x="766" y="100" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-17: 3 contributions</title></rect>
     <rect class="cell d-52" x="766" y="114" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-18: 1 contribution</title></rect>
-    <rect class="cell d-53" x="766" y="128" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-19: 5 contributions</title></rect>
+    <rect class="cell d-53" x="766" y="128" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-19: 5 contributions</title></rect>
     <rect class="cell d-54" x="766" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-20: 1 contribution</title></rect>
     <rect class="cell d-55" x="766" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-21: 1 contribution</title></rect>
     <rect class="cell d-50" x="780" y="72" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-22: 2 contributions</title></rect>
@@ -491,7 +491,7 @@
     <rect class="cell d-56" x="794" y="142" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-04: 2 contributions</title></rect>
     <rect class="cell d-57" x="794" y="156" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-05: 1 contribution</title></rect>
     <rect class="cell d-52" x="808" y="72" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-06: 1 contribution</title></rect>
-    <rect class="cell d-53" x="808" y="86" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-07: No contributions</title></rect>
+    <rect class="cell d-53" x="808" y="86" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-07: 1 contribution</title></rect>
     <rect class="cell d-54" x="808" y="100" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-08: No contributions</title></rect>
     <rect class="cell d-55" x="808" y="114" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-09: No contributions</title></rect>
     <rect class="cell d-56" x="808" y="128" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-10: No contributions</title></rect>
@@ -499,7 +499,7 @@
     <rect class="cell d-58" x="808" y="156" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-12: No contributions</title></rect>
 
   <!-- Footer Stats -->
-  <text x="44" y="197" class="stat" xml:space="preserve"><tspan class="stat-hi">308</tspan> contributions in the last year  ·  streak <tspan class="stat-hi">70d</tspan>  ·  longest <tspan class="stat-hi">70d</tspan></text>
+  <text x="44" y="197" class="stat" xml:space="preserve"><tspan class="stat-hi">309</tspan> contributions in the last year  ·  streak <tspan class="stat-hi">71d</tspan>  ·  longest <tspan class="stat-hi">71d</tspan></text>
 
   <!-- Legend -->
     <text x="703" y="197" class="label" text-anchor="end">less</text>
